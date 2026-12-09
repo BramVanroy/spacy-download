@@ -3,7 +3,7 @@ from setuptools import find_packages, setup
 
 
 setup(
-    name="spacy_download",
+    name="spacy-download",
     version="1.1.0",
     description="Download and load spaCy models on-the-fly.",
     long_description=Path("README.md").read_text(encoding="utf-8"),
@@ -11,7 +11,7 @@ setup(
     keywords="nlp spacy spacy-extension",
     package_dir={"": "src"},
     packages=find_packages("src"),
-    url="https://github.com/BramVanroy/spacy_download",
+    url="https://github.com/BramVanroy/spacy-download",
     author="Bram Vanroy",
     author_email="bramvanroy@hotmail.com",
     license="MIT",
@@ -29,8 +29,8 @@ setup(
         "Operating System :: OS Independent"
     ],
     project_urls={
-        "Bug Reports": "https://github.com/BramVanroy/spacy_download/issues",
-        "Source": "https://github.com/BramVanroy/spacy_download",
+        "Bug Reports": "https://github.com/BramVanroy/spacy-download/issues",
+        "Source": "https://github.com/BramVanroy/spacy-download",
     },
     python_requires=">=3.6",
     install_requires=["spacy<4.0.0,>=3.0.0"],
